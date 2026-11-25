@@ -6,6 +6,11 @@ name: xhs-export
 description: "小红薯公开数据结构化导出（只读）：关键词搜笔记、爆款选题、笔记详情、评论舆情、博主作品、粉丝获赞与收藏，输出 JSON，不登录不发布。触发词：小红书、小红薯、xhs、rednote、笔记链接、博主主页、竞品监控、KOL筛选、评论分析。用户要查小红书笔记、评论、选题、竞品或舆情时使用；抖音、快手、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.2.3
+display_name: "小红薯结构化导出｜笔记导出CSV·评论表格·批量Excel"
+display_name_en: "Xiaohongshu Export"
+description_zh: "小红薯（小红书）公开数据只读导出技能：关键词搜笔记（综合/最新/最多点赞/最多评论/最多收藏排序，1–10000 条）、笔记详情（正文与互动数）、评论抓取（可按近 N 天过滤）、博主资料与作品列表及获赞/收藏/互动数据，全部以结构化 JSON 输出，可直接导入 Excel / BI 生成报表与 CSV 表格。支持整段粘贴 App 分享文案自动抽链并保留 xsec_token；出参覆盖标题、作者、点赞/收藏/评论/分享、链接与时间。包月搜索 40 条、作品 30 条、评论 20 条，超限返回 PLAN_LIMIT，详情无条数限制；按量 Token 单次最多 10000 条。不登录、不发布、不点赞、不评论、不关注，无封号风险；零第三方依赖（Node.js 16.14+），国内直连无需代理。"
+description_en: "Read-only Xiaohongshu (RED) public-data export skill that turns public notes, comments and creator stats into structured JSON for Excel / BI reporting and CSV delivery. Keyword note search with relevance / newest / most-liked / most-commented / most-collected sorting (1-10000 records), note detail with body and engagement, comment pulls filterable by recent N days, and creator profile with works list plus follower, like and collect stats. Paste an entire app share text and the skill auto-extracts links while keeping xsec_token. Output covers title, author, likes / collects / comments / shares, links and timestamps. Monthly plan: up to 40 searches, 30 work pulls and 20 comment pulls (over-limit returns PLAN_LIMIT); detail is uncapped; pay-as-you-go tokens allow 10,000 records per call. Never logs in, publishes, likes, comments or follows - no ban risk. Zero third-party dependencies (Node.js 16.14+), direct connection in mainland China. Requires GUAIKEI_API_TOKEN."
+author: "新郑市怪奇信息技术工作室"
 category: 数据分析
 homepage: https://www.guaikei.com
 metadata:
